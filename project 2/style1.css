@@ -1,0 +1,23 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+    text-align: center;
+}
+
+.photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+/* Simple responsive */
+@media (max-width: 600px) {
+    body {
+        background-color: #f0f0f0;
+    }
+
+    .photo {
+        width: 120px;
+        height: 120px;
+    }
+}
